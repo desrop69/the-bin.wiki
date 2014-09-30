@@ -5,22 +5,6 @@ The game needs an overarching plot.  Some ideas follow:
 * Meet a creature that exists in a 1-bit world.  Help it to proceed to richer and richer worlds by powers of 2.
 * Second person narration, ethereal feel, you are the 1-bit organism
 
-# Hardware Topics
-
-## Machine architecture (instruction set)
-
-## Transistor
-
-## Logic Gates
-
-## Memory Circuits (flip-flop, latch)
-
-## Accumulator
-
-## Multiplexor
-
-## Storage
-
 # Software Topics
 
 ## Assembly
