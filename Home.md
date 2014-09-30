@@ -5,12 +5,6 @@ The game needs an overarching plot.  Some ideas follow:
 * Meet a creature that exists in a 1-bit world.  Help it to proceed to richer and richer worlds by powers of 2.
 * Second person narration, ethereal feel, you are the 1-bit organism
 
-## Realms
-Like Zelda, more and more of the "map" becomes available to the player as they become more powerful/developed. Each realm will correspond to a "curriculum" of Computer Science?
-* Each realm has a number of "tracks?" - software/communication/storage/processing/memory/discrete math
-* Each realm covers one topic?
-* Each realm is greater bit-depth? - the UX can become richer
-
 ## Mechanics
 Leverage touchscreen UX.  Overhead 2-D.  Orthogonal? Evolve per realm?  As memory and storage increase the player can see more of the map at one time.
 
