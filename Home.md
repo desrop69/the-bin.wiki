@@ -3,17 +3,3 @@ The game needs an overarching plot.  Some ideas follow:
 * Help a symbiote to make its host organism more powerful and capable - to do what?
 * Meet a creature that exists in a 1-bit world.  Help it to proceed to richer and richer worlds by powers of 2.
 * Second person narration, ethereal feel, you are the 1-bit organism
-
-# Math Topics
-
-## Combinatorics
-
-## Boolean algebra
-
-## Numeric systems
-
-## Binary math
-
-## Graphs
-
-## Information Theory
