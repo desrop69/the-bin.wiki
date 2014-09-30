@@ -5,9 +5,6 @@ The game needs an overarching plot.  Some ideas follow:
 * Meet a creature that exists in a 1-bit world.  Help it to proceed to richer and richer worlds by powers of 2.
 * Second person narration, ethereal feel, you are the 1-bit organism
 
-## Mechanics
-Leverage touchscreen UX.  Overhead 2-D.  Orthogonal? Evolve per realm?  As memory and storage increase the player can see more of the map at one time.
-
 ## Puzzles and Minigames
 The game will make use of puzzles and minigames appropriate to each realm.
 * Towers of Hanoi
