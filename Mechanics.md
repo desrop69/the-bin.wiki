@@ -1,0 +1,1 @@
+Leverage touchscreen UX.  Overhead 2-D.  Orthogonal? Evolve per realm?  As memory and storage increase the player can see more of the map at one time.
