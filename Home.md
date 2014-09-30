@@ -5,15 +5,6 @@ The game needs an overarching plot.  Some ideas follow:
 * Meet a creature that exists in a 1-bit world.  Help it to proceed to richer and richer worlds by powers of 2.
 * Second person narration, ethereal feel, you are the 1-bit organism
 
-## Puzzles and Minigames
-The game will make use of puzzles and minigames appropriate to each realm.
-* Towers of Hanoi
-* Pico Fermi Bagels
-* Wiring circuits (action)
-* Optimizing timings and settings to execute instructions
-* Write programs (assembler, visualize data structures)
-* "Drills" - binary math, discrete (counting)
-
 # Hardware Topics
 
 ## Machine architecture (instruction set)
