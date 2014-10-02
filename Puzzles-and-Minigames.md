@@ -5,3 +5,4 @@ The game will make use of puzzles and minigames appropriate to each realm.
 * Optimizing timings and settings to execute instructions
 * Write programs (assembler, visualize data structures)
 * "Drills" - binary math, discrete (counting)
+* Traverse a graph (with finger) using an algorithm (e.g.: depth-first) or navigate a maze using the algorithm
