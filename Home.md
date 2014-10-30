@@ -1,5 +1,1 @@
 Educational Android game.  Intended to educate people from 12 years old up about topics in Computer Science. The game will take the form of an adventure in the spirit of "Adventure," or "Zelda."  There will be quests for items necessary to proceed from one realm to another, but the items collected will require that the player have some knowledge of a topic in Computer Science.
-The game needs an overarching plot.  Some ideas follow:
-* Help a symbiote to make its host organism more powerful and capable - to do what?
-* Meet a creature that exists in a 1-bit world.  Help it to proceed to richer and richer worlds by powers of 2.
-* Second person narration, ethereal feel, you are the 1-bit organism
