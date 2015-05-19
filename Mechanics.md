@@ -1,5 +1,14 @@
 Leverage touchscreen UX.  Overhead 2-D.  Orthogonal? Evolve per realm?  As memory and storage increase the player can see more of the map at one time.
-## Areas
+## Navigation
+The overworld may look like a printed circuit board, except the traces will be only one-bit wide.  Each "village" will be a tangle of traces (because there are more places to visit).
+### Transistors
+* There will be "transistors" along the way as the bit travels the overworld.
+* Transistors will flicker quickly or slowly.  The closer the match to the bit's clock, the easier it is to travel through them.
+* Some will be impossible to cross, but in fact are oscillating so quickly that the bit can't perceive their rate.
+* These will seem to slow down as the bit's clock speed increases.
+* The bit may take it's chances to jump into a transistor, but if it misses, a monster may appear.
+### 
+## Areas - Original Text
 * A realm may be divided into discrete areas or they may "flow" together
 * If discrete:
  * The character may move freely in a rectangular area smaller than the screen and centered on the screen
