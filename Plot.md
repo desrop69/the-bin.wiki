@@ -53,6 +53,6 @@ To find the Wizard, the bit needs to leave the village and progress across the o
 
 Along the way, the bit will find or capture "masks."  The masks help in defeating the nybbles.  At first, there will only be the bit and a 'NOT' operation.  The bit will need to set to 'lo' each 'hi' bit of an enemy nybble.  A mask will let the bit alter more than one bit in an enemy nybble.
 
-The bit will need to develop two more operations to effectively use a mask, though.  First will be 'OR,' so setting the mask bits to 'hi' so it matches the nybbles bits and applying (casting ;) 'OR' will set the nybble's bits to 'lo.' As the bit gains masks, it will not need to laboriously set each bit, but may be able to select the most appropriate mask.  The bit may gain capacity as it gains experience.
+The bit will need to develop two more operations to effectively use a mask, though.  First will be 'XOR,' so setting the mask bits to 'hi' so it matches the nybbles bits and applying (casting ;) 'XOR' will set the nybble's bits to 'lo.' As the bit gains masks, it will not need to laboriously set each bit, but may be able to select the most appropriate mask.  The bit may gain mask-carrying capacity as it gains experience.
 
-The wizard will be at the end of a dungeon.
+The wizard will be at the end of a dungeon where the bit must bring to bear all the bit-flipping expertise it has gained in the overworld.
